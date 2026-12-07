@@ -1,2 +1,1 @@
-# portfolio
-Graphic Design &amp; Print Production Portfolio
+Portfolio update. Preview index.html locally. Upload the contents of this folder to the existing repository, retaining assets. Review permissions before publishing. Testimonials not included pending verified source. Holiday card and invitation are text-only pending permission.
